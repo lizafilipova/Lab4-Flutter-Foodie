@@ -1,0 +1,145 @@
+[
+  {
+    "name": "Avocado toast",
+    "category": "Breakfast",
+    "emoji": "🥑",
+    "minutes": 10,
+    "description": "A fresh and simple breakfast.",
+    "ingredients": [
+      "2 slices of bread",
+      "1 avocado",
+      "Lemon juice"
+    ],
+    "steps": [
+      "Toast the bread.",
+      "Mash avocado with lemon juice.",
+      "Spread over toast."
+    ]
+  },
+  {
+    "name": "Berry pancakes",
+    "category": "Breakfast",
+    "emoji": "🥞",
+    "minutes": 20,
+    "description": "Fluffy pancakes with berries.",
+    "ingredients": [
+      "1 cup flour",
+      "1 egg",
+      "1 cup milk",
+      "Berries"
+    ],
+    "steps": [
+      "Mix flour, egg and milk.",
+      "Fry small pancakes on both sides.",
+      "Serve with berries."
+    ]
+  },
+  {
+    "name": "Greek salad",
+    "category": "Lunch",
+    "emoji": "🥗",
+    "minutes": 15,
+    "description": "A colorful and refreshing salad.",
+    "ingredients": [
+      "Cucumber",
+      "Tomatoes",
+      "Feta",
+      "Olive oil"
+    ],
+    "steps": [
+      "Chop vegetables.",
+      "Add feta.",
+      "Dress with olive oil."
+    ]
+  },
+  {
+    "name": "Tomato pasta",
+    "category": "Dinner",
+    "emoji": "🍝",
+    "minutes": 25,
+    "description": "Classic pasta with tomato sauce.",
+    "ingredients": [
+      "200 g pasta",
+      "Tomatoes",
+      "Garlic",
+      "Olive oil"
+    ],
+    "steps": [
+      "Boil pasta until tender.",
+      "Cook garlic and tomatoes in oil.",
+      "Mix pasta with sauce."
+    ]
+  },
+  {
+    "name": "Veggie pizza",
+    "category": "Dinner",
+    "emoji": "🍕",
+    "minutes": 30,
+    "description": "A crispy pizza with vegetables.",
+    "ingredients": [
+      "Pizza dough",
+      "Tomato sauce",
+      "Mozzarella",
+      "Bell pepper"
+    ],
+    "steps": [
+      "Spread sauce on dough.",
+      "Add cheese and peppers.",
+      "Bake at 220°C until golden."
+    ]
+  },
+  {
+    "name": "Banana smoothie",
+    "category": "Breakfast",
+    "emoji": "🥤",
+    "minutes": 5,
+    "description": "A creamy banana drink.",
+    "ingredients": [
+      "1 banana",
+      "200 ml milk",
+      "Honey"
+    ],
+    "steps": [
+      "Peel banana.",
+      "Blend all ingredients.",
+      "Serve chilled."
+    ]
+  },
+  {
+    "name": "Rice bowl",
+    "category": "Lunch",
+    "emoji": "🍚",
+    "minutes": 20,
+    "description": "A colorful lunch bowl.",
+    "ingredients": [
+      "Cooked rice",
+      "Carrot",
+      "Cucumber",
+      "Soy sauce"
+    ],
+    "steps": [
+      "Prepare rice.",
+      "Slice vegetables.",
+      "Combine and add soy sauce."
+    ]
+  },
+  {
+    "name": "Chocolate mug cake",
+    "category": "Dessert",
+    "emoji": "🍫",
+    "minutes": 8,
+    "description": "A quick chocolate treat.",
+    "ingredients": [
+      "4 tbsp flour",
+      "2 tbsp cocoa",
+      "3 tbsp milk",
+      "1 tbsp oil",
+      "2 tbsp sugar"
+    ],
+    "steps": [
+      "Mix ingredients in a microwave-safe mug.",
+      "Microwave for 60–90 seconds until set.",
+      "Let cool before serving."
+    ]
+  }
+]
